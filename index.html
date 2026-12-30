@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberSafe : découvre les bases de la cybersécurité.">
+  <title>CyberSafe | Apprendre la cybersécurité</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>🛡️ CyberSafe</h1>
+    <nav aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#cours">Cours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <h2>Bienvenue dans CyberSafe</h2>
+      <p>Apprends à comprendre et à protéger le monde numérique.</p>
+      <a class="button" href="#cours">Découvrir les cours</a>
+    </section>
+
+    <section id="cours">
+      <h2>Nos cours</h2>
+
+      <div class="cards">
+        <article class="card">
+          <h3>🔐 Les mots de passe</h3>
+          <p>Découvre comment protéger tes comptes.</p>
+        </article>
+
+        <article class="card">
+          <h3>🌐 Les réseaux</h3>
+          <p>Comprends comment fonctionne Internet.</p>
+        </article>
+
+        <article class="card">
+          <h3>💻 La sécurité web</h3>
+          <p>Apprends à créer des sites plus sûrs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Nous contacter</h2>
+
+      <form id="contactForm">
+        <label for="name">Ton prénom :</label>
+        <input
+          type="text"
+          id="name"
+          maxlength="40"
+          required
+        >
+
+        <label for="message">Ton message :</label>
+        <textarea
+          id="message"
+          maxlength="500"
+          required
+        ></textarea>
+
+        <button type="submit">Envoyer</button>
+        <p id="result" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 CyberSafe — Apprendre à se protéger.</p>
+  </footer>
+
+</body>
+</html>
